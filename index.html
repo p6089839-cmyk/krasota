@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клиенты для Бьюти-Мастера | Запись под завязку</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .glass {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <!-- Hero -->
+    <header class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-purple-900 via-pink-900 to-rose-900 opacity-90"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1616394584733-2e6b1f8c5f3d')] bg-cover bg-center opacity-20"></div>
+        
+        <div class="container relative z-10 text-center px-6">
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 fade-in">Хватит работать в полсилы</h1>
+            <p class="text-2xl md:text-3xl max-w-4xl mx-auto mb-10 fade-in">130+ рабочих методов, как заполнить запись под завязку<br>и зарабатывать от 150 до 450 тысяч рублей в месяц</p>
+            
+            <a href="https://yookassa.ru/my/i/ahAG7eK4uM-G/l" target="_blank" 
+               class="inline-block bg-gradient-to-r from-pink-500 to-rose-500 text-white text-2xl font-bold px-16 py-8 rounded-full hover:scale-105 transition-all duration-300 shadow-2xl">
+                Купить курс за 50 000 ₽
+            </a>
+            
+            <div class="mt-12 text-lg opacity-90 fade-in">
+                Уже прошли: <strong>184 мастера</strong> • Средний рост дохода: <strong>+380%</strong>
+            </div>
+        </div>
+    </header>
+
+    <!-- Отзывы -->
+    <section class="py-24 bg-zinc-950">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-4">Как меняется жизнь после курса</h2>
+            <p class="text-xl text-pink-300 mb-16">Реальные результаты реальных мастеров</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-10 rounded-3xl text-left fade-in">
+                    <p class="text-lg italic mb-6">"За первый месяц после курса у меня +47 новых клиентов! Я наконец-то вышла на доход 280 тысяч."</p>
+                    <strong>— Виктория Смирнова</strong><br>
+                    <span class="text-pink-400">Лэшмейкер, Санкт-Петербург</span>
+                </div>
+                <div class="glass p-10 rounded-3xl text-left fade-in">
+                    <p class="text-lg italic mb-6">"Запись теперь на 3–4 недели вперёд. Повысила цены — клиенты всё равно идут."</p>
+                    <strong>— Анна Ковалёва</strong><br>
+                    <span class="text-pink-400">Бровист, Москва</span>
+                </div>
+                <div class="glass p-10 rounded-3xl text-left fade-in">
+                    <p class="text-lg italic mb-6">"Самое ценное — партнёрства с врачами. Теперь стабильный поток без рекламы."</p>
+                    <strong>— Елена Морозова</strong><br>
+                    <span class="text-pink-400">Косметолог, Краснодар</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как будет проходить курс -->
+    <section class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Как будет проходить курс</h2>
+            <div class="max-w-4xl mx-auto space-y-12">
+                <div class="glass p-10 rounded-3xl fade-in">
+                    <h3 class="text-2xl font-semibold mb-4">1. Формат обучения</h3>
+                    <p class="text-lg">Курс полностью в записи + практические задания. Вы проходите в удобное для себя время. Длительность — 2–3 дня интенсивного обучения.</p>
+                </div>
+                <div class="glass p-10 rounded-3xl fade-in">
+                    <h3 class="text-2xl font-semibold mb-4">2. Что вы получите сразу после оплаты</h3>
+                    <ul class="list-disc list-inside text-lg space-y-3 mt-4">
+                        <li>Доступ ко всем 9 модулям курса</li>
+                        <li>Дневник прогресса в Excel</li>
+                        <li>Скрипты, шаблоны и чек-листы</li>
+                        <li>Доступ в закрытый чат поддержки</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Примеры методов -->
+    <section class="py-24 bg-zinc-950">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Примеры методов, которые вы получите</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №12:</strong> Как вывести анкету в топ на Profi.ru за 48 часов<br>
+                    <span class="opacity-75">Пошаговая схема + текст откликов, которые дают 70% конверсию</span>
+                </div>
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №27:</strong> Продающие Reels, которые приносят 10–20 заявок в неделю<br>
+                    <span class="opacity-75">Формула + 12 готовых сценариев под разные ниши</span>
+                </div>
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №48:</strong> Как договориться с гинекологом и получать 8–15 клиентов в месяц<br>
+                    <span class="opacity-75">Готовые шаблоны сообщений + схема отката</span>
+                </div>
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №89:</strong> Автоматическая воронка в Telegram, которая работает даже пока вы спите<br>
+                    <span class="opacity-75">Настройка чат-бота + прогревающие цепочки</span>
+                </div>
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №104:</strong> Как просить рекомендации у клиентов так, чтобы они сами приводили подруг<br>
+                    <span class="opacity-75">Скрипт + система бонусов</span>
+                </div>
+                <div class="glass p-8 rounded-3xl fade-in">
+                    <strong>Метод №127:</strong> Серый метод через «двойные аккаунты» на агрегаторах<br>
+                    <span class="opacity-75">Как обходить ограничения и быть в топе постоянно</span>
+                </div>
+            </div>
+            <p class="text-center mt-12 text-xl opacity-80">И это только 6 из 130+ методов...</p>
+        </div>
+    </section>
+
+    <!-- Финальный CTA -->
+    <section class="py-32 bg-gradient-to-br from-pink-600 via-purple-700 to-violet-800 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold mb-8">Готовы наконец заполнить свою запись?</h2>
+            <p class="text-2xl mb-12">Начните зарабатывать по-настоящему уже в этом месяце</p>
+            
+            <a href="https://yookassa.ru/my/i/ahAG7eK4uM-G/l" target="_blank" 
+               class="inline-block bg-white text-black text-2xl font-bold px-20 py-10 rounded-full hover:scale-105 transition-all duration-300">
+                Купить курс за 50 000 ₽
+            </a>
+        </div>
+    </section>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            document.querySelectorAll('.fade-in').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.85) {
+                    el.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
